@@ -20,6 +20,25 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.svg",
   },
+  // Default share image for every page that does not set its own. Without it
+  // LinkedIn picks the first image on the page (a testimonial headshot).
+  // No title or description here on purpose: pages keep their own.
+  openGraph: {
+    type: "website",
+    siteName: "RevWisely",
+    images: [
+      {
+        url: "/images/og-default.jpg",
+        width: 1200,
+        height: 627,
+        alt: "RevWisely, AI-enabled revenue systems",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/og-default.jpg"],
+  },
 };
 
 export default function RootLayout({
