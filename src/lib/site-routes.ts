@@ -33,6 +33,7 @@ export const STATIC_ROUTES: Route[] = [
   { path: "/outcome-pricing", priority: 0.8, label: "Outcome Pricing" },
   { path: "/fractional-leadership", priority: 0.8, label: "Fractional Leadership" },
   { path: "/case-study", priority: 0.8, label: "Case Studies" },
+  { path: "/case-study/account-research", priority: 0.7, label: "Case study, account research at Quantum Energy" },
   { path: "/case-study/ai-native-workflows", priority: 0.7, label: "Case study, AI-native workflows" },
   { path: "/case-study/lowering-cost-of-sales", priority: 0.7, label: "Case study, lowering cost of sales" },
   { path: "/case-study/operational-visibility", priority: 0.7, label: "Case study, operational visibility" },

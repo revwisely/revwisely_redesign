@@ -8,6 +8,18 @@ import { openCalendly } from "@/lib/calendly";
 
 const caseStudies = [
   {
+    label: "Sales Account Research",
+    title: "Days of Account Research,\nNow 15 Minutes",
+    description:
+      "How Quantum Energy's sales team turned account research it never had time to finish into a sourced account file in minutes.",
+    stats: [
+      { value: "15 min", label: "Per account" },
+      { value: "Every", label: "Opportunity researched" },
+      { value: "100%", label: "Claims sourced" },
+    ],
+    href: "/case-study/account-research",
+  },
+  {
     label: "AI-Native Revenue Operations",
     title: "Moving to AI-Native\nWorkflows Is Transformative",
     description:
