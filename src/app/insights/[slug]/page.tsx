@@ -12,6 +12,9 @@ const data = blogData as Record<string, {
 
 // Image map for posts that have hero images
 const imageMap: Record<string, string> = {
+  "twelve-months-of-running-our-business-on-ai": "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
+  "14-questions-about-running-a-business-on-ai": "/images/blog/14-questions-about-running-a-business-on-ai.jpeg",
+  "satya-nadellas-vision-for-ai-our-experience-building-it": "/images/blog/satya-nadellas-vision-for-ai-our-experience-building-it.jpeg",
   "time-to-rethink-your-marketing-organization": "/images/blog/time-to-rethink-your-marketing-organization.jpeg",
   "how-we-should-rethink-crm-in-the-ai-era": "/images/blog/how-we-should-rethink-crm-in-the-ai-era.jpeg",
   "everyone-can-do-more-marketing-now-what": "/images/blog/everyone-can-do-more-marketing-now-what.jpeg",
@@ -183,6 +186,24 @@ const videoMap: Record<
   string,
   { src: string; poster: string; duration: string; uploadDate: string }
 > = {
+  "twelve-months-of-running-our-business-on-ai": {
+    src: "/videos/twelve-months-of-running-our-business-on-ai.mp4",
+    poster: "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
+    duration: "PT61.3S",
+    uploadDate: "2026-12-07",
+  },
+  "14-questions-about-running-a-business-on-ai": {
+    src: "/videos/14-questions-about-running-a-business-on-ai.mp4",
+    poster: "/images/blog/14-questions-about-running-a-business-on-ai.jpeg",
+    duration: "PT67.9S",
+    uploadDate: "2026-11-30",
+  },
+  "satya-nadellas-vision-for-ai-our-experience-building-it": {
+    src: "/videos/satya-nadellas-vision-for-ai-our-experience-building-it.mp4",
+    poster: "/images/blog/satya-nadellas-vision-for-ai-our-experience-building-it.jpeg",
+    duration: "PT55.8S",
+    uploadDate: "2026-11-23",
+  },
   "time-to-rethink-your-marketing-organization": {
     src: "/videos/time-to-rethink-your-marketing-organization.mp4",
     poster: "/images/blog/time-to-rethink-your-marketing-organization.jpeg",

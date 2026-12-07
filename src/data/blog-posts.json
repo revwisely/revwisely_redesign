@@ -1,4 +1,694 @@
 {
+  "twelve-months-of-running-our-business-on-ai": {
+    "title": "Twelve Months of Running Our Business on AI",
+    "slug": "twelve-months-of-running-our-business-on-ai",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Eighteen months ago, we were thinking about how AI could make us more productive. Fast forward to today: I never imagined how much it changed the way we run our business."
+      },
+      {
+        "type": "paragraph",
+        "text": "Now we run much of Revwisely using an internal AI system we call Maestro. It comprises eight workflows and more than 50 AI agents spanning marketing, sales, and business operations. Work that once took weeks can now be accomplished in minutes, and we operate with far less administrative overhead than we once did."
+      },
+      {
+        "type": "paragraph",
+        "text": "As significant as these efficiency gains have been, what’s more interesting is how much our thinking has evolved. Some of our original assumptions proved correct. Others we’ve had to reconsider entirely."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here are ten things we’ve learned along the way."
+      },
+      {
+        "type": "heading",
+        "text": "1. Making employees more productive isn’t the same as making the business more productive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Like many businesses, our initial experience with AI involved using it to help individuals do their jobs. Research became easier, writing took less time, and we could accomplish more in a given day."
+      },
+      {
+        "type": "paragraph",
+        "text": "But making an individual more productive doesn’t necessarily address the inefficiencies that exist between people, processes, and systems. An employee might save an hour preparing something that subsequently sits in someone else’s inbox for three days."
+      },
+      {
+        "type": "paragraph",
+        "text": "The bigger opportunity lies in improving how work gets done across the business. Once we started looking at AI through that lens, we began identifying opportunities that were orders of magnitude more interesting than automating individual tasks."
+      },
+      {
+        "type": "heading",
+        "text": "2. Don’t automate a business process before questioning whether it should exist in its current form."
+      },
+      {
+        "type": "paragraph",
+        "text": "Much of how businesses operate today reflects the capabilities and limitations of the software they’ve purchased over the years. We’ve become remarkably accustomed to adapting our business processes to accommodate software rather than the other way around."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider CRM. Why do we need people to document their interactions with customers when a system can capture and interpret much of that information itself?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before engineering an AI workflow, we map how the work gets done today and then consider how it should get done tomorrow. The two can look remarkably different."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve found that some of the biggest efficiency gains come from eliminating steps in a process rather than automating them."
+      },
+      {
+        "type": "heading",
+        "text": "3. Institutional knowledge is the foundation of an effective AI system."
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the most important investments we’ve made in Maestro has been building what we refer to as the company brain."
+      },
+      {
+        "type": "paragraph",
+        "text": "It contains knowledge about our business, customers, positioning, methodologies, operating practices, and standards. Rather than having individual agents operate with their own fragmented understanding of our business, they draw upon a common body of knowledge."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider the process of developing marketing content. The quality of the output depends as much on the system’s understanding of our business and intended audience as it does on the capabilities of the underlying AI model."
+      },
+      {
+        "type": "paragraph",
+        "text": "Institutional knowledge has always been a valuable business asset. AI gives us a way to put considerably more of that knowledge to work."
+      },
+      {
+        "type": "heading",
+        "text": "4. Building an AI agent is relatively easy. Getting a collection of agents to work together is not."
+      },
+      {
+        "type": "paragraph",
+        "text": "There’s no shortage of demonstrations of what AI agents can do. Engineering a collection of agents into a workflow that people can depend on every day is another matter altogether."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agents need to share information, coordinate activities, understand dependencies, and know what to do when something doesn’t go according to plan. The output of one agent often becomes the input of another. An error early in a workflow can have significant implications further downstream."
+      },
+      {
+        "type": "paragraph",
+        "text": "Much of our engineering effort has gone into how agents work together rather than what individual agents do. Reliability is a property of the entire workflow, not simply the intelligence of its constituent agents."
+      },
+      {
+        "type": "heading",
+        "text": "5. Human judgment becomes more important, not less."
+      },
+      {
+        "type": "paragraph",
+        "text": "Applying AI to our business has forced us to become considerably more deliberate about the role people play in getting work done."
+      },
+      {
+        "type": "paragraph",
+        "text": "When designing a workflow, we’re explicit about what the system does, what a person does, where human judgment is needed, and who owns the outcome."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our marketing workflows, for example, can accomplish much of the research, analysis, content development, and quality assurance involved in producing a piece of content. A person remains responsible for determining whether that content should see the light of day."
+      },
+      {
+        "type": "paragraph",
+        "text": "The objective isn’t to remove people from business processes. It’s to make better use of their expertise and judgment while relieving them of much of the work that doesn’t require either."
+      },
+      {
+        "type": "heading",
+        "text": "6. Quality needs to be engineered into the process."
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the challenges with AI is that it can produce something that looks perfectly credible and is fundamentally wrong."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve learned to incorporate quality assurance into the design of our workflows. This includes establishing acceptance criteria, validating claims against source material and checking outputs against our business standards before they reach a person for review."
+      },
+      {
+        "type": "paragraph",
+        "text": "Today, more than 90% of Maestro’s outputs submitted for human approval are approved on the first pass."
+      },
+      {
+        "type": "paragraph",
+        "text": "Had we relied exclusively on people to identify and correct shortcomings in the output, much of the efficiency we gained would have been lost in reviewing and reworking it. Human review should be the final quality check, not the entire quality assurance process."
+      },
+      {
+        "type": "heading",
+        "text": "7. AI engineering is as much a business discipline as a technical one."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some of the most consequential decisions we’ve made in building Maestro had surprisingly little to do with technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "They involved understanding how our business operates, determining what constitutes good work, resolving ambiguities in business processes, and establishing accountability for outcomes."
+      },
+      {
+        "type": "paragraph",
+        "text": "It’s one of the reasons we place so much importance on technical project management in our client engagements. Someone needs to understand the business well enough to challenge how a process works and understand the technology well enough to determine how it could work."
+      },
+      {
+        "type": "paragraph",
+        "text": "Neither business expertise nor AI engineering alone is sufficient to realize the full opportunity."
+      },
+      {
+        "type": "heading",
+        "text": "8. The economics of building versus buying software have changed forever."
+      },
+      {
+        "type": "paragraph",
+        "text": "We recently faced a substantial price increase for the time tracking software we’d used for years. We liked the product but used relatively little of its functionality."
+      },
+      {
+        "type": "paragraph",
+        "text": "So we built our own solution in a day. Time tracking, timesheets, project reporting, and invoicing are now capabilities within Maestro."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve also moved off our legacy CRM. Rather than replacing it with another CRM application, we’ve made CRM part of how we run our business."
+      },
+      {
+        "type": "paragraph",
+        "text": "This doesn’t mean we’ll stop buying software. But the economics have changed sufficiently that we’re increasingly questioning which capabilities warrant purchasing standalone applications and which we’d be better served by building ourselves."
+      },
+      {
+        "type": "heading",
+        "text": "9. The best interface may be no new interface at all."
+      },
+      {
+        "type": "paragraph",
+        "text": "For years, introducing a new business capability typically meant introducing another application employees needed to learn, log into and maintain."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’re increasingly questioning that approach."
+      },
+      {
+        "type": "paragraph",
+        "text": "As Maestro evolves, we’re making more of its functionality accessible through Slack, where much of our internal communication already takes place. If someone can initiate a workflow, retrieve information or approve an outcome without leaving the environment in which they’re already working, why introduce another application?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The objective isn’t to give employees another system to operate. It’s to make the business easier to operate. It’s an important distinction that has implications for how we think about enterprise software more broadly."
+      },
+      {
+        "type": "heading",
+        "text": "10. The work is never finished, and that’s increasingly an advantage."
+      },
+      {
+        "type": "paragraph",
+        "text": "Maestro isn’t a system we implemented and subsequently maintain. It’s a system that continually evolves with our business."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve even engineered Maestro to help identify inefficiencies in its own workflows and recommend improvements for our engineers to consider."
+      },
+      {
+        "type": "paragraph",
+        "text": "What makes this particularly interesting is that our ability to improve how we operate is itself becoming a capability of the business. We’re less constrained by a software vendor’s product roadmap, and the time between identifying an opportunity for improvement and implementing it has become considerably shorter."
+      },
+      {
+        "type": "paragraph",
+        "text": "The more capable Maestro becomes, the more opportunities we see to improve how our business operates."
+      },
+      {
+        "type": "heading",
+        "text": "Rethinking how a business should operate"
+      },
+      {
+        "type": "paragraph",
+        "text": "Perhaps the biggest change has been in the questions we ask ourselves. We spend less time asking what else we could do with AI and more time asking how we would design our business if we were starting it from scratch, knowing what’s possible today."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d encourage other business leaders to consider that same question. The answers may have surprisingly little resemblance to how their businesses operate today."
+      },
+      {
+        "type": "cta",
+        "text": "If you’re thinking about how AI could fundamentally improve the way your business operates, we’d be happy to show you how we run ours and share more about what we’ve learned, what’s worked, and what we’d do differently. Schedule a conversation. {{Schedule a Consultation}}"
+      }
+    ]
+  },
+  "14-questions-about-running-a-business-on-ai": {
+    "title": "14 Questions About Running a Business on AI",
+    "slug": "14-questions-about-running-a-business-on-ai",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When I was at Microsoft, we regularly showed customers how we used our own technology to run the business. It was a powerful way to demonstrate what was possible, and it’s an approach we use today at Revwisely."
+      },
+      {
+        "type": "paragraph",
+        "text": "Several times a week, we demonstrate Maestro, the internal AI system we use to run much of our marketing, sales, and business operations. Maestro consists of eight workflows, more than 50 AI agents, and a shared knowledge base we call the brain. In one demonstration, we showed how a single request in Slack can set multiple agents to work, producing 15 to 20 pieces of on-brand content in roughly two hours."
+      },
+      {
+        "type": "paragraph",
+        "text": "What I find interesting about these conversations is how little time we spend discussing what AI can do. Business leaders increasingly want to understand how it works within an organization, how it learns, how people retain control, and what makes it reliable."
+      },
+      {
+        "type": "paragraph",
+        "text": "This week, I’m sharing 14 questions a prospect recently asked, consolidated and lightly edited for clarity, along with our answers."
+      },
+      {
+        "type": "heading",
+        "text": "How does the system actually work?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>1. How can one request produce so many different pieces of content?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "The work is divided among specialized agents. One researches the topic, another writes the article, others produce supporting materials, and still others check the work for quality."
+      },
+      {
+        "type": "paragraph",
+        "text": "The agents operate within a coordinated workflow that defines what happens, in what order, and what must be completed before the next step begins. The article becomes the foundation for social posts, videos, and downloadable playbooks, while the system manages the handoffs between agents."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>2. How do you control the format and structure of everything it produces?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most of that work happens before we run the workflow. We establish templates, writing guidelines, brand standards, and instructions for each type of content. These become part of the knowledge the agents consult when doing their work."
+      },
+      {
+        "type": "paragraph",
+        "text": "The goal is to make important decisions once rather than repeat the same instructions every time we want something produced. When our standards change, we update the shared knowledge rather than retrain everyone individually."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>3. What tools do you use to generate videos?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "We built a video production plugin that coordinates several specialized tools for direction, visual production, quality control, and voice narration. The interesting part isn’t any individual tool. It’s how they’re orchestrated."
+      },
+      {
+        "type": "paragraph",
+        "text": "The system develops the video, presents alternative frames for approval, produces narration, checks that audio and visuals are synchronized, and creates different versions for our website and LinkedIn. People still make creative decisions at designated points, but the system handles much of the production work."
+      },
+      {
+        "type": "heading",
+        "text": "How does the system learn and improve?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Once we’d demonstrated the output, the conversation shifted to something more interesting. What happens when the work isn’t quite right?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>4. What happens when someone doesn’t like something the system produces?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "They give feedback, much as they would to a colleague. We use Slack and Google Docs as interfaces to Maestro. Someone reviewing an article might request a different headline, suggest a change in tone, or identify something that doesn’t meet our standards."
+      },
+      {
+        "type": "paragraph",
+        "text": "The system makes the correction and produces a revised version. But correcting one piece of work is different from teaching the system not to repeat the mistake."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>5. How does the system actually learn from feedback?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "We distinguish between an edit and a new rule. An edit fixes the immediate problem, while a rule changes how the system approaches similar work in the future."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose Maestro writes a LinkedIn post with paragraphs that are too long. We can shorten that post or propose a rule limiting paragraph length in future posts. Once approved, that rule becomes part of the knowledge agents consult before doing their work."
+      },
+      {
+        "type": "paragraph",
+        "text": "The AI model isn’t retraining itself. We’re improving the instructions and knowledge the agents use, so the system gets better without having to start from scratch each time."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>6. Who decides which feedback becomes a permanent rule?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "This is where things can get messy. Five people in marketing can have five different opinions about how something should be written. If every suggestion becomes a rule, you end up with conflicting instructions."
+      },
+      {
+        "type": "paragraph",
+        "text": "That’s why every workflow has a designated human owner. Anyone involved in the work can suggest an improvement, but the owner decides whether it should become a permanent instruction. Proposed changes are recorded, reviewed, and, if approved, added to the appropriate part of the shared brain."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>7. How often does someone need to review and approve changes?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "Frequently in the beginning, but much less often once the workflow matures. Early on, we’re refining instructions, correcting mistakes, and establishing standards. Over time, the volume of necessary corrections should decline."
+      },
+      {
+        "type": "paragraph",
+        "text": "Owners can receive notifications when changes are proposed or review them on a schedule. There’s no universal cadence. Our content workflow has been operating for roughly ten months, and it requires substantially less routine correction today than when we started."
+      },
+      {
+        "type": "heading",
+        "text": "How do agents work together without constant supervision?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The next set of questions explored how we move from AI helping someone complete a task to AI doing work without someone managing every step."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>8. How do agents pass work to one another automatically?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "Through workflows we’ve designed. Each agent performs a task, its output passes through checks, and the work moves automatically to the next agent. If something fails a required check, it gets sent back for correction."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, an article must pass its checks before other agents use it to produce supporting content. No one needs to manually copy work between agents or remember which task comes next."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>9. Can workflows run automatically without someone asking them to start?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "Absolutely. Some workflows run on a schedule, while others start when a particular event occurs."
+      },
+      {
+        "type": "paragraph",
+        "text": "We have a weekly process that researches questions prospective buyers are asking and identifies opportunities to improve our visibility in search engines and AI assistants. We also run daily processes that look for relevant problem statements on Reddit and LinkedIn."
+      },
+      {
+        "type": "paragraph",
+        "text": "Other workflows can start when a signal arrives, such as a website interaction. In each case, the system initiates and coordinates the work without someone remembering to ask."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>10. Where does all of this run?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our agents run in a server environment, allowing workflows to operate independently of someone’s laptop or an open chat session. Slack is one way we interact with Maestro, but it isn’t where all the work happens."
+      },
+      {
+        "type": "paragraph",
+        "text": "Scheduled jobs and event triggers run in the background, where agents work together to complete tasks. That distinction is important because it allows us to move beyond using AI as a personal assistant and start treating it as part of our business operations."
+      },
+      {
+        "type": "heading",
+        "text": "How do you know when you can trust it?"
+      },
+      {
+        "type": "paragraph",
+        "text": "This was my favorite part of the conversation. Producing something impressive once is relatively easy. Producing consistently good work without constant intervention is a different challenge."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>11. How do you know when a workflow is ready to operate without someone watching every step?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "We start with supervision. During the initial phase, a person reviews the work at important steps. We’re looking for mistakes, inconsistencies, and situations the original instructions didn’t anticipate."
+      },
+      {
+        "type": "paragraph",
+        "text": "As reliability improves, we introduce automated checks that replace some manual reviews. We typically examine records of at least 50 workflow runs before becoming comfortable with a workflow. But the number alone doesn’t establish readiness. What matters is whether the system produces repeatable results and handles failures appropriately."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>12. How do you catch and correct mistakes made by agents?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "We use what we call gates. A gate is a checkpoint between steps in a workflow that determines whether the work meets specific requirements before allowing it to proceed."
+      },
+      {
+        "type": "paragraph",
+        "text": "An article might need to follow a particular structure, avoid prohibited language, or include required information. If it fails, the system sends it back for correction and checks it again. These gates are particularly useful for enforcing rules that shouldn’t be left to interpretation."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>13. How do you evaluate creativity and quality, not just rule compliance?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "This was an excellent question because a piece of content can follow every rule and still be mediocre. That’s why we use quality control agents in addition to gates."
+      },
+      {
+        "type": "paragraph",
+        "text": "A gate checks whether specific requirements have been met. A quality agent evaluates the work against broader standards. For video, that might include narration, synchronization, and visual quality. For writing, it includes the standards we’ve established for useful, well-written content."
+      },
+      {
+        "type": "paragraph",
+        "text": "Even then, automated checks have limits. Something can pass every test and still fail to resonate with an audience. That’s why people retain ownership and approval of work published or sent outside the company."
+      },
+      {
+        "type": "paragraph",
+        "text": "<strong>14. How long does it take to implement and train a system like this?</strong>"
+      },
+      {
+        "type": "paragraph",
+        "text": "It depends on the workflows, the quality of available information, and how clearly the business can define what good work looks like."
+      },
+      {
+        "type": "paragraph",
+        "text": "We begin with discovery and process mapping, then build the shared brain, establish workflows, test them under supervision, and gradually introduce more automation. For this prospect, we’d proposed a 30, 60, and 90-day implementation plan that included training and ownership transfer."
+      },
+      {
+        "type": "paragraph",
+        "text": "We assume customers will eventually want to operate and improve their own systems. Our job isn’t simply to build something that works. It’s to make sure the people who inherit it know how to manage and improve it."
+      },
+      {
+        "type": "heading",
+        "text": "What I took away from the conversation"
+      },
+      {
+        "type": "paragraph",
+        "text": "A year or two ago, most conversations about AI focused on what it could do. Could it write an article, research a company, or produce a video? What struck me about this conversation was how quickly we moved past those questions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Now the focus is how the system learns, who makes decisions, how we maintain quality, and when we can trust it to operate independently. These are as much questions about how to run a business as they are about technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve spent more than a year learning that there’s a considerable difference between giving employees AI tools and building an AI-native operating system. Maestro has helped us increase the volume, speed, and quality of our work without adding headcount at the same rate. Getting there, however, required us to rethink how we organize work, establish standards, and assign responsibility."
+      },
+      {
+        "type": "cta",
+        "text": "The questions suggest that business leaders are beginning to think beyond AI adoption and about what it takes to operate differently. If you’d like to discuss what this could mean for your organization, schedule a conversation. {{Schedule a Consultation}}"
+      }
+    ]
+  },
+  "satya-nadellas-vision-for-ai-our-experience-building-it": {
+    "title": "Satya Nadella’s Vision for AI. Our Experience Building It.",
+    "slug": "satya-nadellas-vision-for-ai-our-experience-building-it",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Microsoft’s CEO described a future where people manage AI agents, organizational knowledge becomes a competitive advantage, and growth no longer requires proportional increases in headcount. We’ve spent the past 18 months testing many of these ideas in the real world."
+      },
+      {
+        "type": "paragraph",
+        "text": "I spent part of this week following Microsoft’s Ignite conference, where CEO Satya Nadella shared his vision for how AI will change the way organizations operate. Having spent years at Microsoft earlier in my career, I still pay attention to what the company is thinking."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nadella described a future where people and AI agents work together, companies build on their organizational knowledge, and employees increasingly direct work rather than execute every task themselves. I agree with much of his vision. Much of what he described is happening at RevWisely."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the past 18 months, we’ve been building and operating Maestro, an AI-native system that helps us run RevWisely. Today, Maestro consists of eight workflows and more than 50 AI agents spanning marketing, sales, and business operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’re a small company, not Microsoft, and our experience doesn’t mean these ideas will work equally well everywhere. But we’ve learned quite a bit about what works, what doesn’t, and what changes when AI becomes part of how a business operates."
+      },
+      {
+        "type": "heading",
+        "text": "Better Tools or a Better Way to Work?"
+      },
+      {
+        "type": "paragraph",
+        "text": "For most companies, AI begins with giving employees access to ChatGPT, Copilot, or similar tools. That’s a reasonable starting point. Employees can write faster, conduct research, analyze information, and complete tasks that previously took hours. But making individual employees more productive only gets you so far."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider a typical sales process. Someone researches a prospective customer, prepares for a meeting, takes notes, updates the CRM, writes a follow-up, and coordinates next steps. AI can help with each activity individually, but the employee is still responsible for connecting everything. The work hasn’t fundamentally changed. It’s just happening faster."
+      },
+      {
+        "type": "paragraph",
+        "text": "At RevWisely, we’ve taken a different approach. Instead of asking how AI can help someone complete a task, we ask how the entire process should work if AI is available from the beginning."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our Meeting Intelligence workflow is a good example. It goes beyond transcription and summarization. The system evaluates conversations, distinguishes commitments from casual remarks, identifies follow-up actions, and makes relevant information available to other workflows. People remain involved, particularly where judgment and accountability matter. But they no longer need to manually perform every step."
+      },
+      {
+        "type": "paragraph",
+        "text": "Giving employees AI tools makes individuals more productive. Building AI-native workflows changes how the organization operates."
+      },
+      {
+        "type": "heading",
+        "text": "The Next Employee You Don’t Hire"
+      },
+      {
+        "type": "paragraph",
+        "text": "I’ve spent much of my career building and managing sales and marketing organizations. When the workload increased, we hired more people. It was a perfectly reasonable approach because there weren’t many alternatives. Today, there are."
+      },
+      {
+        "type": "paragraph",
+        "text": "Much of the public discussion about AI and employment focuses on whether companies will replace existing workers. Some undoubtedly will. But I suspect the more immediate and widespread impact will be less dramatic and more consequential. Companies will increasingly avoid hiring people they otherwise would have needed."
+      },
+      {
+        "type": "paragraph",
+        "text": "At RevWisely, we get a considerable amount of marketing, sales, research, reporting, and operational work done with a very small team. Without Maestro, we’d need substantially more people to accomplish the same amount of work. We haven’t achieved this by replacing a large workforce. We rebuilt our business around a simple question: Should this work be done by a person or a system?"
+      },
+      {
+        "type": "paragraph",
+        "text": "This doesn’t mean companies will stop hiring. Businesses will still need talented people, especially as they enter new markets, develop new capabilities, and grow. But I think the next hiring conversation will look different. Instead of automatically approving another position when workloads increase, leaders will ask whether the work can be absorbed by existing employees supported by AI-enabled workflows."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI may change your next hiring decision long before it eliminates an existing job."
+      },
+      {
+        "type": "paragraph",
+        "text": "For CEOs and CFOs, this creates an opportunity to grow revenue faster than headcount, improving operating leverage without necessarily reducing the existing workforce. It also raises a question I haven’t heard discussed nearly enough. If companies hire fewer junior employees, how will they develop the experienced professionals and future leaders they’ll eventually need? I don’t have a good answer yet."
+      },
+      {
+        "type": "heading",
+        "text": "When Individual Contributors Become Managers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hiring fewer people is one consequence of reorganizing work around AI. Another is how dramatically the jobs themselves can change."
+      },
+      {
+        "type": "paragraph",
+        "text": "Traditionally, we’ve distinguished between people who do the work and people who manage the people doing the work. AI blurs that distinction."
+      },
+      {
+        "type": "paragraph",
+        "text": "Imagine a marketing professional responsible for producing a weekly campaign. Historically, that person might research the audience, develop messaging, write content, coordinate creative, prepare distribution, and analyze results. With an AI-native workflow, much of that execution can be performed by specialized agents."
+      },
+      {
+        "type": "paragraph",
+        "text": "Instead of doing all that work, the employee sets the direction, reviews what the agents produce, and steps in when something needs attention."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’re already experiencing this at RevWisely. Our team members interact with Maestro through Slack, initiate workflows, review results, and make decisions about what happens next. They’re not managing dozens of human employees. But they are responsible for the output of systems performing tasks that people once handled."
+      },
+      {
+        "type": "paragraph",
+        "text": "That requires a different set of skills. Judgment becomes more important. So does the ability to define a good outcome, recognize poor-quality work, understand how processes connect, and identify opportunities for improvement."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also changes how we should measure performance. Historically, we’ve often evaluated individual contributors based on their personal output. How many campaigns did they create? How many accounts did they research? How many reports did they produce?"
+      },
+      {
+        "type": "paragraph",
+        "text": "In an AI-native organization, those measures are less useful. What matters more is the business outcome, not how much work someone personally completed. I don’t believe every employee will become an AI workflow manager. Some roles will remain primarily human, and many will combine traditional execution with AI supervision."
+      },
+      {
+        "type": "heading",
+        "text": "What Happens to Everything the Company Knows?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Another part of Nadella’s keynote caught my attention. He talked about the importance of companies owning and building upon their organizational intelligence. Microsoft introduced Microsoft IQ, a platform designed to make business knowledge available across applications and agents."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve learned firsthand why this matters. One of the biggest problems with traditional business systems is that knowledge gets scattered. Customer information lives in the CRM. Meeting discussions live in recordings and notes. Marketing knowledge lives in documents. Important decisions are buried in Slack conversations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Employees spend an enormous amount of time finding, reconstructing, and transferring information. AI doesn’t automatically solve that problem. An agent without the right context can produce an impressive-looking answer that’s completely wrong."
+      },
+      {
+        "type": "paragraph",
+        "text": "That’s why we’ve invested in a centralized knowledge foundation for Maestro. Our agents share access to information about our business, customers, and processes. Something learned in one workflow can be used by another without someone having to move the information manually."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider what happens after a customer meeting. Competitive intelligence, product feedback, buying signals, and commitments become available to other workflows rather than remaining buried in a CRM note. The value isn’t just finding information faster. It’s making what the company knows available wherever it can be useful."
+      },
+      {
+        "type": "paragraph",
+        "text": "There’s a catch, of course. The information has to be accurate, current, and accessible to the right people and systems. Bad information shared across 50 agents can create problems much faster than bad information sitting in one document."
+      },
+      {
+        "type": "heading",
+        "text": "Trust Is Where Things Get Interesting"
+      },
+      {
+        "type": "paragraph",
+        "text": "Which brings me to another important part of Nadella’s keynote: trust. Microsoft is investing in ways for organizations to manage, monitor, and evaluate AI agents. We’ve spent considerable time thinking about this ourselves."
+      },
+      {
+        "type": "paragraph",
+        "text": "When an employee uses AI to draft an email, the risk is relatively contained. Someone can review the draft before sending it. When an AI agent participates in a workflow involving multiple systems, mistakes can travel much further."
+      },
+      {
+        "type": "paragraph",
+        "text": "An incorrect customer classification can trigger the wrong outreach. An inaccurate meeting summary can create a false commitment. A flawed research result can influence an important business decision. We’ve learned that reliable AI workflows require considerably more than well-written prompts."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our approach includes defined responsibilities, explicit quality criteria, independent review, PASS/FAIL checks, human oversight, and monitoring. We also distinguish between work agents can complete independently and decisions requiring human approval."
+      },
+      {
+        "type": "paragraph",
+        "text": "None of this guarantees perfection. Our agents still make mistakes, and our workflows require ongoing attention. But we’ve learned that building the controls into a workflow is much better than trying to catch problems after the fact."
+      },
+      {
+        "type": "paragraph",
+        "text": "There’s another dimension to trust that matters just as much: economics. It’s easy to become impressed by how much work AI can generate. But generating more content, reports, or research isn’t necessarily valuable."
+      },
+      {
+        "type": "paragraph",
+        "text": "At RevWisely, we measure execution time, output quality, productivity, and the business value of completed workflows. We’re not trying to win a contest for having the most AI agents. We’re trying to accomplish more with the resources we have."
+      },
+      {
+        "type": "heading",
+        "text": "What We’ve Learned Along the Way"
+      },
+      {
+        "type": "paragraph",
+        "text": "After 18 months of building Maestro, I’ve come to believe that becoming an AI-native company is more about rethinking how a business operates than deploying new technology."
+      },
+      {
+        "type": "paragraph",
+        "text": "Building an individual agent isn’t difficult anymore. Connecting agents into reliable workflows that people actually use is another matter. You have to understand the existing process, figure out what you’d do differently, and decide which decisions should remain with people."
+      },
+      {
+        "type": "paragraph",
+        "text": "We certainly haven’t figured everything out. Our workflows require maintenance, our agents make mistakes, and there are plenty of tasks where people still do better work. But we’ve seen enough to believe the opportunity is much larger than making employees more productive."
+      },
+      {
+        "type": "paragraph",
+        "text": "The real opportunity is building companies that can accomplish far more without having to keep adding people, tools, and complexity."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’ll leave you with a question I’ve been asking myself and other business leaders: If you were building your company from scratch today, knowing what AI can do, would you organize the work the same way?"
+      },
+      {
+        "type": "paragraph",
+        "text": "I suspect most of us would answer no."
+      },
+      {
+        "type": "cta",
+        "text": "If you’d like to explore how AI workflows will improve your sales, marketing, and business operations, schedule a conversation. {{Schedule a Consultation}}"
+      }
+    ]
+  },
   "time-to-rethink-your-marketing-organization": {
     "title": "Time to Rethink Your Marketing Organization",
     "slug": "time-to-rethink-your-marketing-organization",

@@ -8,9 +8,9 @@ import Footer from "@/components/Footer";
 const POSTS_PER_PAGE = 16; // 4 rows × 4 columns
 
 const featuredPost = {
-  title: "Time to Rethink Your Marketing Organization",
-  image: "/images/blog/time-to-rethink-your-marketing-organization.jpeg",
-  slug: "time-to-rethink-your-marketing-organization",
+  title: "Twelve Months of Running Our Business on AI",
+  image: "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
+  slug: "twelve-months-of-running-our-business-on-ai",
 };
 
 const sidebarPosts = [
@@ -21,6 +21,21 @@ const sidebarPosts = [
 ];
 
 const posts = [
+  {
+    title: "14 Questions About Running a Business on AI",
+    image: "/images/blog/14-questions-about-running-a-business-on-ai.jpeg",
+    slug: "14-questions-about-running-a-business-on-ai",
+  },
+  {
+    title: "Satya Nadella’s Vision for AI. Our Experience Building It.",
+    image: "/images/blog/satya-nadellas-vision-for-ai-our-experience-building-it.jpeg",
+    slug: "satya-nadellas-vision-for-ai-our-experience-building-it",
+  },
+  {
+    title: "Time to Rethink Your Marketing Organization",
+    image: "/images/blog/time-to-rethink-your-marketing-organization.jpeg",
+    slug: "time-to-rethink-your-marketing-organization",
+  },
   {
     title: "How We Should Rethink CRM in the AI Era",
     image: "/images/blog/how-we-should-rethink-crm-in-the-ai-era.jpeg",
