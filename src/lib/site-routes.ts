@@ -42,6 +42,7 @@ export const STATIC_ROUTES: Route[] = [
   { path: "/newsletter", priority: 0.6, label: "Newsletter" },
   { path: "/talent", priority: 0.5, label: "Talent" },
   { path: "/talent/apply", priority: 0.4, label: "Apply" },
+  { path: "/privacy", priority: 0.3, label: "Privacy Policy" },
 ];
 
 /** Every insight post, derived from the content file the pages themselves read. */

@@ -135,6 +135,12 @@ export default function Footer() {
           <p className="text-xs text-[var(--graphite)]">
             &copy; {new Date().getFullYear()} RevWisely LLC. Maestro AI Revenue System&#8482; is a trademark of RevWisely.
           </p>
+          <a
+            href="/privacy"
+            className="text-xs text-[var(--graphite)] transition-colors duration-200 hover:text-[var(--brand-red)]"
+          >
+            Privacy Policy
+          </a>
         </div>
       </div>
     </footer>
