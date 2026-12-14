@@ -7,11 +7,12 @@ import BlogPostClient from "./BlogPostClient";
 const data = blogData as Record<string, {
   title: string;
   slug: string;
-  content: { type: string; text: string }[];
+  content: { type: string; text: string; rows?: string[][] }[];
 }>;
 
 // Image map for posts that have hero images
 const imageMap: Record<string, string> = {
+  "10-priorities-for-b2b-cmos-in-2027": "/images/blog/10-priorities-for-b2b-cmos-in-2027.jpeg",
   "twelve-months-of-running-our-business-on-ai": "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
   "14-questions-about-running-a-business-on-ai": "/images/blog/14-questions-about-running-a-business-on-ai.jpeg",
   "satya-nadellas-vision-for-ai-our-experience-building-it": "/images/blog/satya-nadellas-vision-for-ai-our-experience-building-it.jpeg",
@@ -186,6 +187,12 @@ const videoMap: Record<
   string,
   { src: string; poster: string; duration: string; uploadDate: string }
 > = {
+  "10-priorities-for-b2b-cmos-in-2027": {
+    src: "/videos/10-priorities-for-b2b-cmos-in-2027.mp4",
+    poster: "/images/blog/10-priorities-for-b2b-cmos-in-2027.jpeg",
+    duration: "PT71.8S",
+    uploadDate: "2026-12-14",
+  },
   "twelve-months-of-running-our-business-on-ai": {
     src: "/videos/twelve-months-of-running-our-business-on-ai.mp4",
     poster: "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",

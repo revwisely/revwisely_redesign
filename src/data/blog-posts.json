@@ -1,4 +1,276 @@
 {
+  "10-priorities-for-b2b-cmos-in-2027": {
+    "title": "10 Priorities for B2B CMOs in 2027",
+    "slug": "10-priorities-for-b2b-cmos-in-2027",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "AI is challenging conventional thinking about how marketing should operate, contribute to revenue growth, and create competitive advantage."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’ve spent much of my career building and running sales and marketing organizations in companies ranging from Microsoft to early-stage startups. Along the way, I’ve hired marketing teams, invested in marketing technology, built demand generation programs and implemented practices considered conventional wisdom in B2B marketing today."
+      },
+      {
+        "type": "paragraph",
+        "text": "What’s interesting about the work we do at Revwisely is how often I find myself questioning some of the very practices I spent much of my career implementing. Had you asked me two years ago what a CMO’s priorities should be, I suspect I would have given you a different answer."
+      },
+      {
+        "type": "paragraph",
+        "text": "The backdrop to all of this is a challenging business environment. The 2026 Gartner CMO Spend Survey, which surveyed 401 marketing leaders, found that:"
+      },
+      {
+        "type": "list_item",
+        "text": "Marketing budgets averaged 7.8% of company revenue, essentially unchanged from 2025."
+      },
+      {
+        "type": "list_item",
+        "text": "56% of CMOs reported insufficient budget to execute their marketing strategy."
+      },
+      {
+        "type": "list_item",
+        "text": "15.3% of marketing budgets were allocated to AI initiatives."
+      },
+      {
+        "type": "list_item",
+        "text": "30% of CMOs reported having the organizational readiness necessary to scale AI."
+      },
+      {
+        "type": "paragraph",
+        "text": "CMOs are investing in AI. What’s less clear is whether those investments are making individual marketers more productive or fundamentally improving the performance of their marketing organizations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Based on our experience applying AI at Revwisely and with clients, I would make these my ten priorities if I were a CMO next year."
+      },
+      {
+        "type": "heading",
+        "text": "1. Make operating leverage a marketing objective"
+      },
+      {
+        "type": "paragraph",
+        "text": "For much of my career, growing a marketing organization’s contribution to revenue generally meant asking for more resources. More people, more programs, more software and, inevitably, more budget."
+      },
+      {
+        "type": "paragraph",
+        "text": "What AI introduces is the ability to break that relationship. Can we grow revenue without a corresponding increase in operating expenses? Can we improve the economics of acquiring, retaining and expanding customer relationships?"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are conversations I’d be having with my CEO and CFO. Making individual marketers more productive is worthwhile, but the bigger opportunity is improving the operating leverage of the business."
+      },
+      {
+        "type": "heading",
+        "text": "2. Rethink how marketing work gets done"
+      },
+      {
+        "type": "paragraph",
+        "text": "Giving every marketing employee access to ChatGPT or Claude does not make a marketing organization AI-native."
+      },
+      {
+        "type": "paragraph",
+        "text": "Over the past year, we’ve fundamentally changed how marketing work gets done at Revwisely. Much of that work now happens through workflows within Maestro, the AI system we built to run our business."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve learned that designing these workflows requires being particularly explicit about what the system does, what a person does, where human judgment is required, and who owns the outcome. Getting this right is more important than choosing which AI model to use."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d start by mapping how marketing work gets done today and questioning how much of it needs to be done that way tomorrow. The implications for organizational structure, staffing, and agency relationships could be considerable."
+      },
+      {
+        "type": "heading",
+        "text": "3. Be found where buyers are looking"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marketing organizations have spent the better part of two decades figuring out how to be found on Google. Now buyers are asking AI systems to help them understand business problems, evaluate solutions, and recommend vendors."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d want to know what these systems say about my company, whether they recommend us, which competitors they recommend and why. I’d also want to understand which sources of information are influencing those answers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Answer Engine Optimization (AEO) deserves a place alongside traditional SEO in the marketing plan. We’re still in the early stages of understanding how this discovery channel works, which makes it a particularly interesting area in which to experiment."
+      },
+      {
+        "type": "heading",
+        "text": "4. Build a brain for your marketing organization"
+      },
+      {
+        "type": "paragraph",
+        "text": "One thing that surprised us when we began building AI workflows was how much of the knowledge required to do good marketing work existed in people’s heads."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve since consolidated much of that knowledge into what we call our marketing brain. It contains information about our customers, markets, positioning, messaging and brand standards. Every marketing agent draws upon it."
+      },
+      {
+        "type": "paragraph",
+        "text": "When someone corrects a piece of AI-generated content, we can incorporate that correction into the system’s business rules so that the same mistake doesn’t need to be corrected repeatedly."
+      },
+      {
+        "type": "paragraph",
+        "text": "The longer we use the system, the more it knows about our business and the better it gets at doing our work. I suspect this accumulated institutional knowledge will become one of the more valuable assets a marketing organization possesses."
+      },
+      {
+        "type": "heading",
+        "text": "5. Treat every prospect as a market of one"
+      },
+      {
+        "type": "paragraph",
+        "text": "I’ve spent countless hours over the years segmenting markets, developing campaigns and designing nurture programs. Much of that work involved grouping people because we simply didn’t have the resources or technology to engage them individually."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve begun experimenting with a different approach in Maestro. Based on what the system knows about an individual, their company, their business priorities, and their interactions with us, it can determine how best to engage them."
+      },
+      {
+        "type": "paragraph",
+        "text": "Imagine personalizing everything from the website experience and content a prospect sees to their nurture journey, the timing of engagement, and ultimately the sales experience itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’re still developing this capability, but its implications for how we think about demand generation are particularly interesting."
+      },
+      {
+        "type": "heading",
+        "text": "6. Give the market something worth listening to"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend a few minutes scrolling through LinkedIn, and you’ll get a sense of what happens when virtually everyone acquires the ability to produce marketing content."
+      },
+      {
+        "type": "paragraph",
+        "text": "Producing more content isn’t an advantage if you have nothing interesting to say. I’d be directing more marketing resources toward original research, customer evidence, proprietary insights, and capturing the knowledge of people within the business who have something worth sharing."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI can help us do a much better job of capturing, developing, and distributing that knowledge. The interesting part, however, still needs to come from somewhere."
+      },
+      {
+        "type": "heading",
+        "text": "7. Question the need for all that marketing software"
+      },
+      {
+        "type": "paragraph",
+        "text": "I’ve purchased my fair share of marketing software over the years. What’s interesting is how many of those purchasing decisions influenced how we organized our work."
+      },
+      {
+        "type": "paragraph",
+        "text": "We’ve gone through an exercise at Revwisely of questioning which applications we actually need. We no longer think of CRM, for example, as an application our employees need to log into. We think of it as a set of business capabilities embedded in the workflows through which we run our business."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d apply similar thinking to much of the marketing technology stack. Start with the capabilities the business needs and then determine the simplest, most economical way to provide them."
+      },
+      {
+        "type": "heading",
+        "text": "8. Think beyond the marketing department"
+      },
+      {
+        "type": "paragraph",
+        "text": "Having led both sales and marketing organizations, I’ve experienced firsthand the difficulties that arise when departments operate with different information, processes and measures of success."
+      },
+      {
+        "type": "paragraph",
+        "text": "Customers, of course, experience a single company."
+      },
+      {
+        "type": "paragraph",
+        "text": "What interests me about AI is the possibility of building shared revenue infrastructure that makes customer intelligence available wherever it’s needed. Insights from sales conversations can inform content development. Customer success interactions can identify expansion opportunities. Marketing engagement can inform sales prioritization."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d spend some time with my sales and customer success counterparts in 2027 exploring which workflows would benefit from being designed across departmental boundaries."
+      },
+      {
+        "type": "heading",
+        "text": "9. Rethink who you hire and what they do"
+      },
+      {
+        "type": "paragraph",
+        "text": "If I were building a marketing team from scratch today, I suspect its composition would look different from teams I’ve built in the past."
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d still place considerable value on creativity, commercial judgment, customer understanding, and subject matter expertise. One additional skill I’d be looking for is the ability to design how work gets done, including determining how people and AI can work together effectively."
+      },
+      {
+        "type": "paragraph",
+        "text": "This has implications for hiring, professional development, career paths, and the work we outsource to agencies. It’s also an opportunity to give talented marketers more time to do the work for which we hired them in the first place."
+      },
+      {
+        "type": "heading",
+        "text": "10. Measure business performance, not AI adoption"
+      },
+      {
+        "type": "paragraph",
+        "text": "I’d be adding a few questions to my marketing performance reviews. How much does it cost to execute a particular marketing process? How long does it take? How often does the work need to be redone? Has changing the way we do the work actually improved the outcome?"
+      },
+      {
+        "type": "paragraph",
+        "text": "These measures belong alongside more familiar ones such as revenue contribution, customer acquisition costs, brand strength and customer lifetime value."
+      },
+      {
+        "type": "paragraph",
+        "text": "Knowing how many employees are using AI or how many agents we’ve deployed tells me relatively little about whether my marketing organization is performing any better."
+      },
+      {
+        "type": "heading",
+        "text": "From marketing efficiency to competitive advantage"
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the more interesting lessons from applying AI to our own business is how many of the accepted practices of B2B marketing were shaped by the limitations of the technology available at the time. Many of those constraints no longer exist."
+      },
+      {
+        "type": "paragraph",
+        "text": "Looking ahead, the opportunity is to rethink how CMOs deploy the resources at their disposal. How can they make better use of their existing talent, institutional knowledge, technology, and budget to improve the way marketing operates?"
+      },
+      {
+        "type": "table",
+        "text": "From | To",
+        "rows": [
+          [
+            "From",
+            "To"
+          ],
+          [
+            "Individual productivity",
+            "Organizational productivity"
+          ],
+          [
+            "Marketing automation",
+            "Marketing process reinvention"
+          ],
+          [
+            "Segment-based marketing",
+            "Markets of one"
+          ],
+          [
+            "Fragmented marketing technology",
+            "Integrated revenue infrastructure"
+          ],
+          [
+            "Marketing activity",
+            "Measurable business outcomes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The most successful CMOs will be those who view AI not only as a way to improve marketing efficiency, but as a catalyst to transform their existing organizations into a source of competitive advantage."
+      },
+      {
+        "type": "cta",
+        "text": "If you’re thinking about how AI can improve the way your business operates, we’d be happy to show you how we run ours, what’s worked, and what we’d do differently. {{Schedule a conversation}}."
+      }
+    ]
+  },
   "twelve-months-of-running-our-business-on-ai": {
     "title": "Twelve Months of Running Our Business on AI",
     "slug": "twelve-months-of-running-our-business-on-ai",

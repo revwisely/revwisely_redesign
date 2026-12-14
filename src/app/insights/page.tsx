@@ -8,9 +8,9 @@ import Footer from "@/components/Footer";
 const POSTS_PER_PAGE = 16; // 4 rows × 4 columns
 
 const featuredPost = {
-  title: "Twelve Months of Running Our Business on AI",
-  image: "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
-  slug: "twelve-months-of-running-our-business-on-ai",
+  title: "10 Priorities for B2B CMOs in 2027",
+  image: "/images/blog/10-priorities-for-b2b-cmos-in-2027.jpeg",
+  slug: "10-priorities-for-b2b-cmos-in-2027",
 };
 
 const sidebarPosts = [
@@ -21,6 +21,11 @@ const sidebarPosts = [
 ];
 
 const posts = [
+  {
+    title: "Twelve Months of Running Our Business on AI",
+    image: "/images/blog/twelve-months-of-running-our-business-on-ai.jpeg",
+    slug: "twelve-months-of-running-our-business-on-ai",
+  },
   {
     title: "14 Questions About Running a Business on AI",
     image: "/images/blog/14-questions-about-running-a-business-on-ai.jpeg",

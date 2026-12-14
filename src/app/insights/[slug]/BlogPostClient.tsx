@@ -6,7 +6,7 @@ import { openCalendly } from "@/lib/calendly";
 
 interface BlogPostClientProps {
   title: string;
-  content: { type: string; text: string }[];
+  content: { type: string; text: string; rows?: string[][] }[];
   image: string | null;
   video?: { src: string; poster: string } | null;
 }
@@ -133,6 +133,35 @@ export default function BlogPostClient({ title, content, image, video }: BlogPos
                     )
                   )}
                 </p>
+              );
+            }
+            if (block.type === "table" && block.rows && block.rows.length > 0) {
+              const [head, ...body] = block.rows;
+              return (
+                <div key={i} className="my-10 overflow-hidden rounded-2xl border border-[var(--light-gray)]">
+                  <table className="w-full border-collapse text-left text-base">
+                    <thead className="bg-[var(--off-white)]">
+                      <tr>
+                        {head.map((cell, j) => (
+                          <th key={j} className="px-6 py-4 font-bold text-[var(--dark-graphite)]">
+                            {cell}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {body.map((row, r) => (
+                        <tr key={r} className="border-t border-[var(--light-gray)]">
+                          {row.map((cell, j) => (
+                            <td key={j} className="px-6 py-4 leading-relaxed text-[var(--graphite)]">
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               );
             }
             if (block.type === "list_item") {
